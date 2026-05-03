@@ -1,0 +1,128 @@
+*{
+    font-family: 'Jost',sans-serif;
+}
+
+.bg-div{
+    background-color: #2EB774;
+  }
+.text-color{
+    color: #2EB774;
+}
+.btn-icon{
+    background-color:#2EB774;
+    color:white;
+    
+}
+.btn-icon:hover{
+    background-color:cyan;
+}
+/*head section start*/
+.logo{
+    position: relative;
+    object-fit: contain;
+    top: 0;
+    width: 10%;
+    height: auto;
+    cursor: pointer; 
+}
+
+.logo-heading{
+    position: absolute;
+    top: 20px;
+    left: 100px;
+    font-weight: bold;
+
+}
+.top-bar{
+    background: linear-gradient(60deg, #EEF9FF 30%,#2EB774 30%);
+}
+/*head section end*/
+/*navigation section start*/
+ .nav-home{
+    color: #2EB774;
+    position: relative;
+    top:5px;
+    font-size: 18px;
+    padding: 10px;
+
+ }
+ .nav-home:hover{
+    color: #2EB774;
+ }
+.nav-custom{
+    color: #000000;
+    position: relative;
+    top:5px;
+    font-size: 18px;
+    padding: 10px;
+
+ }
+ .nav-custom:hover{
+    color: #2EB774;
+ }
+ .nav-custom:focus{
+    color: #2EB774;
+ }
+
+ .nav-adjust{
+    color: #000000;
+    position: relative;
+    top:15px;
+    font-size: 18px;
+    padding: 10px;
+
+ }
+ .nav-adjust:hover{
+    color: #2EB774;
+ }
+ .nav-adjust:focus{
+    color: #2EB774;
+ }
+ /*navigation section end*/
+ /*Search Section start*/
+.search-border{
+    border-color:#2EB774;
+
+}
+.my-green-search:focus{
+    border-color:#2EB774;
+    box-shadow: 0 0 8px #2EB774;
+    outline:none;
+    transition: box-shadow 0.3s ease;
+}
+.input-group input::placeholder{
+    color: rgba(255,255,255,0.5);
+}
+/*Search Section End*/
+/*body health care image */
+.care-image{
+    height: 691px;
+    width: 100%;
+}
+/*about us section*/
+ .title h5::before {
+    position: absolute;
+    content: "";
+    width: 45px;
+    height: 3px;
+    right: -55px;
+    bottom: 11px;
+    background: darkgreen;
+}
+
+.title h5::after {
+    position: absolute;
+    content: "";
+    width: 15px;
+    height: 3px;
+    right: -75px;
+    bottom: 11px;
+    background: green;
+}
+
+@media(max-width: 991.98px) {
+ nav > button{
+     position: fixed;
+     right: 0px;
+ }
+}

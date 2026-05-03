@@ -1,0 +1,30 @@
+ 
+.custom-container{
+    display: flex; 
+    align-items: center;
+    column-gap: 10px;
+    height: 20rem;
+    width: 50rem;
+}
+ 
+.custom-icon{
+    border-radius: 50%;
+    position: relative;
+    object-fit: contain;
+    top: 0;
+    width: 40%;
+    border: none;
+    height: auto;
+    cursor: pointer;
+}
+.icon-content{
+     font-family: 'Roboto', sans-serif;
+    font-weight: 600;
+    color: #E0F7FA;
+    letter-spacing: 1px;
+    text-shadow: 0 0 8px rgba(0,255,255,0.5);
+    
+}
+.complaint-div{
+   background: rgba(6, 163, 218, .7);
+}

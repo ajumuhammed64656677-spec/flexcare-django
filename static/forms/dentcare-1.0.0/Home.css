@@ -1,0 +1,44 @@
+
+
+
+
+
+.logo{
+    position: relative;
+    object-fit: contain;
+    top: 0;
+    width: 100px;
+    height: auto;
+    cursor: pointer; 
+}
+
+.logo-heading{
+    position: absolute;
+    top: 20px;
+    left: 100px;
+    font-weight: bold;
+
+}
+  .bg-div{
+    background-color: #2EB774;
+  }
+.text-color{
+    color: #2EB774;
+}
+.search-border{
+    border-color:#2EB774; 
+}
+.my-green-search:focus{
+    border-color:#2EB774;
+    box-shadow: 0 0 8px #2EB774;
+    outline:none;
+    transition: box-shadow 0.3s ease;
+}
+.btn-icon{
+    background-color:#2EB774;
+    color:white;
+    
+}
+.btn-icon:hover{
+    background-color:cyan;
+}

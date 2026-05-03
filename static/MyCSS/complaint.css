@@ -1,0 +1,90 @@
+*{
+    font-family: 'Jost',sans-serif;
+}
+
+.bg-div{
+    background-color: #2EB774;
+  }
+.text-color{
+    color: #2EB774;
+}
+.btn-icon{
+    background-color:#2EB774;
+    color:white;
+    
+}
+.btn-icon:hover{
+    background-color:cyan;
+}
+/*head section start*/
+.logo{
+    position: relative;
+    object-fit: contain;
+    top: 0;
+    width: 15%;
+    height: auto;
+    cursor: pointer; 
+}
+
+.logo-heading{
+    position: absolute;
+    top: 20px;
+    left: 100px;
+    font-weight: bold;
+
+}
+.top-bar{
+    background: linear-gradient(60deg, #EEF9FF 30%,#2EB774 30%);
+}
+/*head section end*/
+/*navigation section start*/
+ .nav-complaint{
+    color: #2EB774;
+    position: relative;
+    top:5px;
+    font-size: 18px;
+    padding: 10px;
+
+ }
+ .nav-complaint:hover{
+    color: #2EB774;
+ }
+.nav-compt{
+    color: #000000;
+    position: relative;
+    top:5px;
+    font-size: 18px;
+    padding: 10px;
+
+ }
+ .nav-compt:hover{
+    color: #2EB774;
+ } 
+ .nav-manage{
+    color: #000000;
+    position: relative;
+    top:15px;
+    font-size: 18px;
+    padding: 10px;
+
+ }
+ .nav-manage:hover{
+    color: #2EB774;
+ }
+ /*navigation section end*/
+ /*Search Section start*/ 
+.search-border{
+    border-color:#2EB774; 
+}
+.my-green-search:focus{
+    border-color:#2EB774;
+    box-shadow: 0 0 8px #2EB774;
+    outline:none;
+    transition: box-shadow 0.3s ease;
+}
+
+/*container section start*/
+.care-image{
+    height: 760px;
+    width: 100%;
+}
